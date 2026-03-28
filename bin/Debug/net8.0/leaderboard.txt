@@ -1,0 +1,6 @@
+PlayerName: Азалия, Level: 5, Score: 700.
+---
+PlayerName: Карим, Level: 4, Score: 110.
+---
+PlayerName: Азали, Level: 2, Score: 10.
+---

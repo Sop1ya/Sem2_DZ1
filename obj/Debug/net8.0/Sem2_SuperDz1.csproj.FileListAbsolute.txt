@@ -1,0 +1,14 @@
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\bin\Debug\net8.0\Sem2_SuperDz1.exe
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\bin\Debug\net8.0\Sem2_SuperDz1.deps.json
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\bin\Debug\net8.0\Sem2_SuperDz1.runtimeconfig.json
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\bin\Debug\net8.0\Sem2_SuperDz1.dll
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\bin\Debug\net8.0\Sem2_SuperDz1.pdb
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\obj\Debug\net8.0\Sem2_SuperDz1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\obj\Debug\net8.0\Sem2_SuperDz1.AssemblyInfoInputs.cache
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\obj\Debug\net8.0\Sem2_SuperDz1.AssemblyInfo.cs
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\obj\Debug\net8.0\Sem2_SuperDz1.csproj.CoreCompileInputs.cache
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\obj\Debug\net8.0\Sem2_SuperDz1.dll
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\obj\Debug\net8.0\refint\Sem2_SuperDz1.dll
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\obj\Debug\net8.0\Sem2_SuperDz1.pdb
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\obj\Debug\net8.0\Sem2_SuperDz1.genruntimeconfig.cache
+C:\Users\tazee\source\repos\Sem2_SuperDz1\Sem2_SuperDz1\obj\Debug\net8.0\ref\Sem2_SuperDz1.dll
